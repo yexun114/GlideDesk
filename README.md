@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/yexun114/GlideDesk/releases">版本下载</a> ·
-  <a href="#功能介绍">功能介绍</a> ·
+  <a href="#功能">功能介绍</a> ·
   <a href="#安装与使用">安装与使用</a> ·
   <a href="docs/Memory10.15-release-notes.md">Memory10.15 发行说明</a> ·
   <a href="https://github.com/yexun114/GlideDesk/issues">问题反馈</a>
@@ -20,7 +20,7 @@ GlideDesk 是面向 Windows 11 x64 的桌面个性化工具，将壁纸播放与
 
 控制台和常驻后台相互独立，关闭设置界面后仍可保持壁纸播放与桌面功能，避免长期保留完整界面进程。
 
-## 功能介绍
+## 功能
 
 ### 01 · 桌面概览与播放控制
 
