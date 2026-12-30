@@ -1,6 +1,6 @@
 # 流光桌面 GlideDesk · Memory10.15
 
-> Windows 11 x64 便携版。此文是发行说明，实际下载以 GitHub Releases 中的正式附件为准。
+> Windows 11 x64 正式版，已发布 [ZIP 与 EXE 两种完整下载](https://github.com/yexun114/GlideDesk/releases/tag/v10.15)。
 
 Memory10.15 在保留桌面壁纸、播放列表、任务栏和桌面组件功能的基础上，重点完善视频预览、播放历史、任务栏隐藏以及资源管理。适合希望将静态与动态壁纸、桌面组件和任务栏设置集中管理的 Windows 11 用户。
 
@@ -20,17 +20,18 @@ Memory10.15 在保留桌面壁纸、播放列表、任务栏和桌面组件功�
 - **时间组件：**窗口靠近或部分遮挡时，未遮挡的时间数字继续根据壁纸取色，日期保持白色。
 
 ## 安装与升级
-1. 从 [Releases](https://github.com/yexun114/GlideDesk/releases) 下载正式发布的 Windows x64 便携压缩包。
+1. 从 [Releases](https://github.com/yexun114/GlideDesk/releases/tag/v10.15) 下载 Windows x64 ZIP 便携包或 EXE 自解压包。
 2. 安装 [.NET 8 Windows 桌面运行时（x64）](https://dotnet.microsoft.com/download/dotnet/8.0)（该版本程序的现有依赖）。
-3. 完整解压至固定目录；保留 `UI` 子目录和同级 DLL。
+3. ZIP 完整解压至固定目录；EXE 双击选择解压位置并创建独立目录。保留 `UI` 子目录和同级 DLL。EXE 未数字签名，是自解压包而非系统级安装器。
 4. 若已有旧版运行，先从系统托盘退出旧版，再启动新版根目录的 `流光桌面.exe`。升级前建议备份配置。
 
-现有发行草稿记录的 ZIP 预期 SHA-256（正式附件上传后需复核）：
+正式发行资产 SHA-256（GitHub 公布的摘要已与本地包核对）：
 
-`F7A4B7E8F0096737ECC07EEC3CE8AF3E7CDEE516ACCE774B29813AB553EC5D0B`
+- ZIP：`F7A4B7E8F0096737ECC07EEC3CE8AF3E7CDEE516ACCE774B29813AB553EC5D0B`
+- EXE：`4FCB4FA201386BC1FFCAC670181CAAC0130B025E1D15D9E378B3550F30DB29C7`
 
 ## 验证与已知限制
-- Memory10.15 开发记录中，581 项自动化测试通过；黑屏视频预览和播放历史已在开发机核对。发布包仍需单独验证。
+- Memory10.15 开发记录中，581 项自动化测试通过；黑屏视频预览和播放历史已在开发机核对。EXE 解压后的 18 个程序文件已与 ZIP 逐项校验一致，已验证不会覆盖已有目标目录。尚未进行全新的 Windows 11 环境完整运行测试。
 - 独占全屏、锁定鼠标及多屏环境尚未全面实机验证，任务栏唤出表现可能因应用和系统环境而异。
 - 极端长黑屏视频可能仍找不到有效预览帧；旧版本未保存的历史无法补回。
 - Wallpaper Engine 提取并非完整实时场景渲染引擎，脚本、粒子、音频响应及动态交互效果可能无法还原。
